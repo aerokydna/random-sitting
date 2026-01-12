@@ -202,7 +202,7 @@ body.dark-mode .main-nav a.active {
 
 /* AdSense Placeholder */
 .ad-placeholder {
-    display: none; /* Hide the ad placeholder as requested */
+    display: block; /* Hide the ad placeholder as requested */
     width: 100%;
     max-width: 728px;
     min-height: 90px;
@@ -389,13 +389,16 @@ body.dark-mode #name-list {
 
 /* Contact Form Styles */
 .contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding: 20px;
-    background-color: var(--surface-color);
-    border-radius: 12px;
-    box-shadow: 0 5px 15px var(--shadow-color);
+    display: flex !important; /* Keep flex for internal layout */
+    flex-direction: column !important;
+    gap: 20px !important;
+    padding: 20px !important;
+    background-color: var(--surface-color) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 5px 15px var(--shadow-color) !important;
+    margin: 0 auto !important; /* Force center */
+    max-width: 800px !important; /* Match content-wrapper max-width for full width within container */
+    width: 100% !important; /* Ensure it takes full width within max-width */
 }
 .contact-form .form-group {
     display: flex;
