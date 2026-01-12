@@ -24,9 +24,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const theme = {
         init() {
             const savedTheme = localStorage.getItem('theme');
-            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-            if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+            // Default to light mode unless 'dark' is explicitly saved
+            if (savedTheme === 'dark') {
                 this.set('dark');
             } else {
                 this.set('light');
